@@ -1,9 +1,9 @@
 import moment from "moment"
 
 function convertDate(date) {
-    if (moment(date,"DD-MM-YY").isValid() == true ) {
-        const newDate = moment(date,"DD-MM-YY").format("DD/MM/YYYY")
-        console.log(newDate)
+    const parseDate = moment(date , "DD-MM-YY",true)
+    if (parseDate.isValid()) {
+        console.log(parseDate.format("DD/MM/YYYY"))
     } else {
         console.log("Error : Please Enter a valid date")
         return
